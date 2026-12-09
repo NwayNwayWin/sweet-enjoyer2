@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<!-- Website template by freewebsitetemplates.com -->
+<html>
+<head>
+	<meta charset="UTF-8" />
+	<title>Sweet Enjoyer | Burmese Traditional Desserts</title>
+	<link rel="stylesheet" type="text/css" href="css/style.css" />
+	<!--[if IE 8]>
+		<link rel="stylesheet" type="text/css" href="css/ie8.css" />
+	<![endif]-->
+	<!--[if IE 7]>
+		<link rel="stylesheet" type="text/css" href="css/ie7.css" />
+	<![endif]-->
+	<!--[if IE 6]>
+		<link rel="stylesheet" type="text/css" href="css/ie6.css" />
+	<![endif]-->
+	<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@1,500&family=Cormorant+Garamond:ital,wght@1,600&family=Dancing+Script:wght@600&display=swap" rel="stylesheet">
+</head>
+<body>	
+<div id="header">
+    <div>
+        <div>
+            <div id="logo">
+                <a href="index.html" class="sweet-logo">
+                    <span class="sweet-logo-name">Sweet Enjoyer</span>
+                    <span class="sweet-logo-tagline">Burmese Traditional Desserts</span>
+                </a>
+            </div>
+
+            <div>
+                <div style="visibility: hidden;">
+                    <a href="signup.html">My Account</a>
+                    <a href="index.html">Help</a>
+                    <a href="signin.html" class="last">Sign in</a>
+                </div>
+
+                <form onsubmit="searchDessert(event)">
+                    <input
+                        type="text"
+                        id="search"
+                        maxlength="50"
+                        placeholder="Search Burmese desserts..."
+                    />
+                    <input type="submit" value="Search" id="searchbtn" />
+                </form>
+            </div>
+        </div>
+
+        <ul>
+            <li class="current"><a href="index.html">Home</a></li>
+            <li><a href="product.html">Dessert Gallery</a></li>
+            <li><a href="about.html">Our Story</a></li>
+            <li><a href="services.html">Dessert Culture</a></li>
+            <li><a href="blog.html">Sweet Recipes</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+
+        <p id="searchResult"></p>
+
+        <div id="section">
+            <ul>
+                <li class="selected"><a href="product.html#mont-lone-yay-paw">mont lone yay paw</a></li>
+                <li><a href="product.html#shwe-yin-aye">shwe yin aye</a></li>
+                <li><a href="product.html#mont-let-saung">mont let saung</a></li>
+                <li><a href="product.html#sanwin-makin">sanwin makin</a></li>
+                <li><a href="product.html#kyauk-kyaw">kyauk kyaw</a></li>
+                <li><a href="product.html#bein-mont">bein mont</a></li>
+                <li><a href="product.html#htoe-mont">htoe mont</a></li>
+                <li><a href="product.html#htamane">htamane</a></li>
+                <li><a href="product.html#other-desserts">other desserts</a></li>
+            </ul>
+
+            <a href="index.html" class="sweet-enjoyer-banner-link">
+                <img src="sweet-enjoyer-banner.png"
+                     alt="Sweet Enjoyer Burmese Traditional Desserts"
+                     class="sweet-enjoyer-banner" />
+            </a>
+        </div>
+    </div>
+</div>
+	<div id="content">
+		<div class="home">
+			<div class="aside">
+    <h1>Discover Burmese Desserts</h1>
+
+    <p>Welcome to Sweet Enjoyer! Explore the wonderful world of traditional Myanmar desserts, where coconut, sticky rice and palm sugar come together to create unforgettable flavours.</p>
+
+    <div class="taste-section">
+        <div class="decoration">✦ ❀ ✦</div>
+
+        <h2>A Taste of Myanmar</h2>
+
+        <p>Our traditional desserts bring together simple local ingredients and generations of culinary traditions.</p>
+
+        <div class="ingredient-list">
+            <div class="ingredient">
+                <img src="images/coconut.jpg" alt="Fresh coconut">
+                <h3>Coconut</h3>
+            </div>
+
+            <div class="ingredient">
+                <img src="images/sticky-rice.jpg" alt="Sticky rice">
+                <h3>Sticky Rice</h3>
+            </div>
+
+            <div class="ingredient">
+                <img src="images/palm-sugar.jpg" alt="Palm sugar">
+                <h3>Palm Sugar</h3>
+            </div>
+        </div>
+
+        <div class="decoration">✦ Sweetness in Every Tradition ✦</div>
+    </div>
+</div>
+			<div class="section">
+				<div>
+					<h2>Sweet Traditions</h2>
+					<p>Discover the rich and delicious world of traditional Burmese desserts. From the creamy taste of shwe yin aye to the sweetness of mont let saung, Myanmar offers a wonderful variety of traditional treats made with coconut, sticky rice, palm sugar and other local ingredients.</p>
+				</div>
+				<ul>
+    <li class="first">
+        <a href="index.html">
+            <img src="images/kyauk-kyaw.jpg" alt="Kyauk Kyaw" />
+        </a>
+    </li>
+    <li>
+        <a href="index.html">
+            <img src="images/bein-mont.jpg" alt="Bein Mont" />
+        </a>
+    </li>
+    <li>
+        <a href="index.html">
+            <img src="images/htamane.jpg" alt="Htamanè" />
+        </a>
+    </li>
+	<li>
+    <a href="index.html">
+        <img src="images/htoe-mont.jpg" alt="Htoe Mont" />
+    </a>
+</li>
+</ul>
+			</div>
+		</div>
+	</div>
+
+	<div id="footer">
+    <div class="home">
+        <div>
+            <div class="aside">
+                <div class="signup">
+                    <div>
+                        <b>Find Your <span>Favourite</span> Dessert</b>
+<p>Explore the traditional sweets of Myanmar.</p>
+<a href="#featured" class="explore-btn">Browse desserts &darr;</a>
+                    </div>
+                </div>
+            </div>
+				<div class="section">
+					<div>
+						<div>
+							<h3><a href="index.html">Traditional Burmese Sweet Treats</a></h3>
+							<p>Burmese desserts are an important part of Myanmar's food culture. Enjoy traditional favourites prepared with local ingredients, beautiful flavours and recipes passed down through generations.</p>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+		<div id="featured">
+	<ul>
+		<li class="first">
+			<a href="index.html"><img src="images/mote-lone-yay-paw.jpg" alt="Mont Lone Yay Paw" /></a>
+			<h2><a href="index.html">Mont Lone Yay Paw</a></h2>
+			<p>Sticky rice balls filled with palm sugar, boiled and rolled in fresh coconut. A favourite during Thingyan, the water festival.</p>
+			<details class="more">
+				<summary>read more</summary>
+				<p>A small piece of palm sugar hides inside each glutinous rice ball and melts as you bite in. These sweets are traditionally made and shared during Thingyan, the Burmese New Year water festival in April.</p>
+			</details>
+		</li>
+		<li>
+			<a href="index.html"><img src="images/shwe-yin-aye.jpg" alt="Shwe Yin Aye" /></a>
+			<h2><a href="index.html">Shwe Yin Aye</a></h2>
+			<p>A cooling bowl of coconut milk with agar jelly, sago, sticky rice and bread, served over ice on hot days.</p>
+			<details class="more">
+				<summary>read more</summary>
+				<p>Served chilled, this is one of the most popular cooling desserts in Myanmar. Colourful jelly, sago and soft bread soak up the sweet coconut milk, which makes it a street-side favourite in the hot season.</p>
+			</details>
+		</li>
+		<li>
+			<a href="index.html"><img src="images/mont-let-saung.jpg" alt="Mont Let Saung" /></a>
+			<h2><a href="index.html">Mont Let Saung</a></h2>
+			<p>Soft rice-flour noodles in coconut milk, sweetened with palm sugar syrup and served with crushed ice.</p>
+			<details class="more">
+				<summary>read more</summary>
+				<p>Soft rice-flour strands, often tinted green, are served cold in coconut milk with palm sugar syrup and ice. It is a light, refreshing sweet that's popular at festivals and on hot days.</p>
+			</details>
+		</li>
+		<li>
+			<a href="index.html"><img src="images/sanwin-makin.jpg" alt="Sanwin Makin" /></a>
+			<h2><a href="index.html">Sanwin Makin</a></h2>
+			<p>A baked semolina cake made with coconut milk, butter and eggs, topped with poppy seeds.</p>
+			<details class="more">
+				<summary>read more</summary>
+				<p>Semolina (called sanwin in Burmese) is cooked with coconut milk, butter and eggs, then baked until golden and topped with poppy seeds. It is a rich, fragrant cake that goes well with tea.</p>
+			</details>
+		</li>
+	</ul>
+</div>
+	<div class="dessert-finder">
+    <h2>Find a Burmese Dessert</h2>
+    <p>What kind of dessert would you like to try?</p>
+
+    <select id="dessertChoice">
+        <option value="">Choose your preference</option>
+        <option value="creamy">Creamy and refreshing</option>
+        <option value="chewy">Sweet and chewy</option>
+        <option value="cake">Soft and rich, like a cake</option>
+        <option value="cold">Cold and refreshing</option>
+        <option value="jelly">Jelly-like desserts</option>
+        <option value="steamed">Steamed desserts</option>
+        <option value="nutty">Nutty desserts</option>
+        <option value="festive">Traditional festive treats</option>
+    </select>
+
+    <button type="button" onclick="findDessert()">
+        Find My Dessert
+    </button>
+
+    <p id="dessertResult"></p>
+</div>
+
+<div id="navigation" class="home-footer">
+    <nav class="footer-links">
+        <a href="index.html" style="color: #79533E; text-decoration: none;">Home</a> |
+        <a href="product.html" style="color: #79533E; text-decoration: none;">Dessert Gallery</a> |
+        <a href="about.html" style="color: #79533E; text-decoration: none;">Our Story</a> |
+        <a href="services.html" style="color: #79533E; text-decoration: none;">Dessert Culture</a> |
+        <a href="blog.html" style="color: #79533E; text-decoration: none;">Sweet Recipes</a> |
+        <a href="contact.html" style="color: #79533E; text-decoration: none;">Contact</a>
+    </nav>
+
+    <p class="footer-copyright">
+        Copyright &copy; Sweet Enjoyer. All rights reserved.
+    </p>
+  <p class="template-credit">
+    <strong>Original Website Template:</strong>
+    <a href="https://freewebsitetemplates.com/preview/cakewebsitetemplate/"
+       target="_blank"
+       style="color: #79533E; font-weight: bold; text-decoration: underline;">
+        View Original Template – Cake Delights
+    </a>
+</p>
+</div>
+    </div>
+
+<div id="welcomePopup" class="welcome-overlay">
+    <div class="welcome-box">
+        <p class="welcome-label">✦ WELCOME ✦</p>
+        <h2>Sweet Enjoyer</h2>
+        <h3>Discover the Sweet Traditions of Myanmar</h3>
+        <p>
+            Explore our traditional desserts, made with
+            coconut, sticky rice and palm sugar.
+        </p>
+        <button onclick="closeWelcome()">
+            Explore Desserts
+        </button>
+    </div>
+</div>
+
+<div class="student-footer" style="clear: both;">
+    <p>Student ID: 26224550 | Name: Nway Nway Win</p>
+</div>
+
+<script>
+	
+let searchMessageTimer;
+
+function searchDessert(event) {
+    event.preventDefault();
+
+    const searchInput = document.getElementById("search").value.trim().toLowerCase();
+    const result = document.getElementById("searchResult");
+
+    const dessertNames = [
+        { name: "Mont Lone Yay Paw", link: "mont-lone-yay-paw" },
+        { name: "Shwe Yin Aye", link: "shwe-yin-aye" },
+        { name: "Mont Let Saung", link: "mont-let-saung" },
+        { name: "Sanwin Makin", link: "sanwin-makin" },
+        { name: "Kyauk Kyaw", link: "kyauk-kyaw" },
+        { name: "Bein Mont", link: "bein-mont" },
+        { name: "Htoe Mont", link: "htoe-mont" },
+        { name: "Htamanè", link: "htamane" },
+        { name: "Mote Si Kyaw", link: "mote-si-kyaw" },
+        { name: "Other Desserts", link: "other-desserts" }
+    ];
+
+    clearTimeout(searchMessageTimer);
+
+    if (searchInput === "") {
+        result.textContent = "Please enter a dessert name to search.";
+        result.className = "search-message";
+    } else {
+        const match = dessertNames.find(dessert =>
+            dessert.name.toLowerCase().includes(searchInput)
+        );
+
+        if (match) {
+            window.location.href = "product.html#" + match.link;
+            return;
+        } else {
+            result.textContent = "Sorry, we couldn't find that dessert. Please try another name.";
+            result.className = "search-message";
+        }
+    }
+
+    searchMessageTimer = setTimeout(function() {
+        result.textContent = "";
+        result.className = "";
+    }, 1500);
+}
+    function findDessert() {
+        const choice = document.getElementById("dessertChoice").value;
+        const result = document.getElementById("dessertResult");
+
+        const desserts = {
+            creamy: "Try Shwe Yin Aye! It is a refreshing Myanmar dessert made with coconut milk, jelly, sago and bread.",
+
+            chewy: "Try Mont Lone Yay Paw! These chewy sticky rice balls are filled with palm sugar and coated with fresh coconut.",
+
+            cake: "Try Sanwin Makin! It is a rich Burmese semolina cake made with coconut milk, butter and eggs.",
+
+            cold: "Try Mont Let Saung! It is a refreshing dessert with soft rice-flour strands, coconut milk, palm sugar syrup and ice.",
+
+            jelly: "Try Kyauk Kyaw! This beautiful coconut jelly has soft layers and a delicate sweetness.",
+
+            steamed: "Try Htaw Mont! Enjoy this traditional Burmese steamed sticky rice cake with its soft and fragrant texture.",
+
+            nutty: "Try Mote Si Kyaw! This traditional sweet treat offers a delicious combination of texture and flavour.",
+
+            festive: "Try Htamanè! This special sticky rice delicacy is traditionally prepared and shared during the Htamanè festival."
+        };
+
+        if (choice === "") {
+            result.textContent = "Please choose your dessert preference first.";
+        } else {
+            result.textContent = desserts[choice];
+        }
+    }
+
+    function closeWelcome() {
+        document.getElementById("welcomePopup").style.display = "none";
+    }
+
+    window.onload = function() {
+        document.getElementById("welcomePopup").style.display = "flex";
+    };
+</script>
+</body>
+</html>

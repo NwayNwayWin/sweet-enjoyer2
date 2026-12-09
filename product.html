@@ -1,0 +1,357 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sweet Enjoyer | Burmese Dessert Gallery</title>
+    <link rel="stylesheet" type="text/css" href="css/style.css">
+
+    <style>
+        .gallery-page {
+            max-width: 1024px;
+            margin: 0 auto;
+            padding: 30px 20px 50px;
+            color: #594536;
+        }
+
+        .gallery-intro {
+            margin-bottom: 30px;
+        }
+
+        .gallery-intro h1 {
+            color: #754d3a;
+            font-family: Georgia, serif;
+            font-size: 30px;
+            margin-bottom: 15px;
+        }
+
+        .gallery-intro p {
+            font-size: 16px;
+            line-height: 1.8;
+        }
+
+        .dessert-grid {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 28px;
+        }
+
+        .dessert-card {
+            background: #f8f0e3;
+            border: 1px solid #dfcfb2;
+            border-radius: 8px;
+            overflow: hidden;
+            scroll-margin-top: 25px;
+        }
+
+        .dessert-card img {
+            display: block;
+            width: 100%;
+            height: 240px;
+            object-fit: cover;
+            object-position: center;
+        }
+
+        .dessert-info {
+            padding: 20px;
+        }
+
+        .dessert-info h2 {
+            color: #754d3a;
+            font-family: Georgia, serif;
+            font-size: 23px;
+            margin: 0 0 12px;
+        }
+
+        .dessert-info p {
+            font-size: 15px;
+            line-height: 1.8;
+            margin: 0 0 12px;
+        }
+
+        .dessert-note {
+            color: #94704d;
+            font-style: italic;
+        }
+
+        .back-to-top {
+            display: inline-block;
+            margin-top: 8px;
+            color: #875d3c;
+            font-weight: bold;
+            text-decoration: none;
+        }
+
+        .back-to-top:hover {
+            text-decoration: underline;
+        }
+
+        @media (max-width: 650px) {
+            .dessert-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .dessert-card img {
+                height: 220px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div id="header">
+        <div>
+            <div id="logo">
+                <a href="index.html" class="sweet-logo">
+                    <span class="sweet-logo-name">Sweet Enjoyer</span>
+                    <span class="sweet-logo-tagline">Burmese Traditional Desserts</span>
+                </a>
+            </div>
+
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li class="current"><a href="product.html">Dessert Gallery</a></li>
+                <li><a href="about.html">Our Story</a></li>
+                <li><a href="services.html">Dessert Culture</a></li>
+                <li><a href="blog.html">Sweet Recipes</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </div>
+    </div>
+
+    <main class="gallery-page" id="top">
+
+        <div class="gallery-intro">
+            <h1>Discover Burmese Desserts</h1>
+            <p>
+                Explore ten traditional desserts from Myanmar. Each dessert
+                has its own ingredients, flavour and cultural story. Choose a
+                dessert to learn more about its ingredients, preparation and
+                place in Myanmar's food culture.
+            </p>
+        </div>
+
+        <div class="dessert-grid">
+
+            <section class="dessert-card" id="mont-lone-yay-paw">
+                <img src="images/mote-lone-yay-paw.jpg"
+                     alt="Mont Lone Yay Paw">
+
+                <div class="dessert-info">
+                    <h2>Mont Lone Yay Paw</h2>
+                    <p>
+                        Mont Lone Yay Paw is a popular Myanmar sweet made
+                        from glutinous rice flour. Small rice balls are filled
+                        with palm sugar and boiled until they float to the
+                        surface. They are then coated with freshly grated
+                        coconut.
+                    </p>
+                    <p class="dessert-note">
+                        Traditionally enjoyed during Thingyan, Myanmar's
+                        New Year water festival.
+                    </p>
+                    <a class="back-to-top" href="#top">Back to top ↑</a>
+                </div>
+            </section>
+
+            <section class="dessert-card" id="shwe-yin-aye">
+                <img src="images/shwe-yin-aye.jpg"
+                     alt="Shwe Yin Aye">
+
+                <div class="dessert-info">
+                    <h2>Shwe Yin Aye</h2>
+                    <p>
+                        Shwe Yin Aye is a refreshing traditional dessert
+                        served cold. It usually contains sweet coconut milk,
+                        jelly, sago, sticky rice and pieces of soft bread.
+                    </p>
+                    <p class="dessert-note">
+                        A favourite treat during Myanmar's hot season.
+                    </p>
+                    <a class="back-to-top" href="#top">Back to top ↑</a>
+                </div>
+            </section>
+
+            <section class="dessert-card" id="mont-let-saung">
+                <img src="images/mont-let-saung.jpg"
+                     alt="Mont Let Saung">
+
+                <div class="dessert-info">
+                    <h2>Mont Let Saung</h2>
+                    <p>
+                        Mont Let Saung is made with soft rice-flour strands,
+                        usually coloured green, and served in sweet coconut
+                        milk with palm sugar syrup. Crushed ice is often
+                        added to make it cool and refreshing.
+                    </p>
+                    <p class="dessert-note">
+                        A popular cooling dessert enjoyed on warm days.
+                    </p>
+                    <a class="back-to-top" href="#top">Back to top ↑</a>
+                </div>
+            </section>
+
+            <section class="dessert-card" id="sanwin-makin">
+                <img src="images/sanwin-makin.jpg"
+                     alt="Sanwin Makin">
+
+                <div class="dessert-info">
+                    <h2>Sanwin Makin</h2>
+                    <p>
+                        Sanwin Makin is a traditional Burmese semolina cake
+                        prepared with coconut milk, sugar, butter and eggs.
+                        It is baked until golden and commonly topped with
+                        poppy seeds.
+                    </p>
+                    <p class="dessert-note">
+                        Its soft, slightly dense texture makes it a lovely
+                        sweet to enjoy with tea.
+                    </p>
+                    <a class="back-to-top" href="#top">Back to top ↑</a>
+                </div>
+            </section>
+
+            <section class="dessert-card" id="kyauk-kyaw">
+                <img src="images/Kyauk-Kyaw-4.webp"
+                     alt="Kyauk Kyaw">
+
+                <div class="dessert-info">
+                    <h2>Kyauk Kyaw</h2>
+                    <p>
+                        Kyauk Kyaw is a traditional coconut jelly dessert
+                        made with coconut milk, agar-agar and sugar. When it
+                        sets, it forms two layers: a white coconut layer and
+                        a clearer jelly layer.
+                    </p>
+                    <p class="dessert-note">
+                        Loved for its smooth texture and gentle coconut
+                        flavour.
+                    </p>
+                    <a class="back-to-top" href="#top">Back to top ↑</a>
+                </div>
+            </section>
+
+            <section class="dessert-card" id="bein-mont">
+                <img src="images/Bein-Mont-2.jpg"
+                     alt="Bein Mont">
+
+                <div class="dessert-info">
+                    <h2>Bein Mont</h2>
+                    <p>
+                        Bein Mont is a traditional Myanmar rice pancake
+                        made from rice flour and coconut. It is cooked until
+                        the outside becomes lightly crisp while the inside
+                        stays soft. Sesame seeds and other toppings add
+                        extra flavour.
+                    </p>
+                    <p class="dessert-note">
+                        Often enjoyed as a freshly made street snack.
+                    </p>
+                    <a class="back-to-top" href="#top">Back to top ↑</a>
+                </div>
+            </section>
+
+            <section class="dessert-card" id="htoe-mont">
+                <img src="images/Htoe-Mont3.jpeg"
+                     alt="Htoe Mont">
+
+                <div class="dessert-info">
+                    <h2>Htoe Mont</h2>
+                    <p>
+                        Htoe Mont is a well-known traditional sweet from
+                        Mandalay. It is made with glutinous rice flour,
+                        coconut, sugar, raisins and nuts such as cashews.
+                    </p>
+                    <p class="dessert-note">
+                        Its chewy texture and rich flavour make it a
+                        popular sweet to share with family and friends.
+                    </p>
+                    <a class="back-to-top" href="#top">Back to top ↑</a>
+                </div>
+            </section>
+
+            <section class="dessert-card" id="htamane">
+                <img src="images/htamane2.jpg"
+                     alt="Htamanè">
+
+                <div class="dessert-info">
+                    <h2>Htamanè</h2>
+                    <p>
+                        Htamanè is a traditional Myanmar sticky rice dish
+                        prepared with glutinous rice, coconut, sesame seeds
+                        and peanuts. The ingredients are mixed and stirred
+                        together until they form a rich, chewy mixture.
+                    </p>
+                    <p class="dessert-note">
+                        It is especially associated with the Htamane
+                        festival and the harvest season.
+                    </p>
+                    <a class="back-to-top" href="#top">Back to top ↑</a>
+                </div>
+            </section>
+
+            <!-- Additional Burmese desserts -->
+
+            <section class="dessert-card" id="other-desserts">
+                <img src="images/Mont-Si-Kyaw.png"
+                     alt="Mote Si Kyaw">
+
+                <div class="dessert-info">
+                    <h2>Mote Si Kyaw</h2>
+                    <p>
+                        Mote Si Kyaw is a traditional Burmese sweet pancake
+                        made with rice flour and sweet ingredients. It is
+                        pan-fried until golden brown, creating a delicious
+                        texture with lightly crisp edges.
+                    </p>
+                    <p class="dessert-note">
+                        A traditional homemade sweet enjoyed as a snack
+                        in Myanmar.
+                    </p>
+                    <a class="back-to-top" href="#top">Back to top ↑</a>
+                </div>
+            </section>
+
+            <section class="dessert-card" id="thargu-pyin">
+                <img src="images/thargu-pyin3.jpeg"
+                     alt="Thargu Pyin">
+
+                <div class="dessert-info">
+                    <h2>Thargu Pyin (Palm Sugar Sago)</h2>
+                    <p>
+                        Thargu Pyin is a traditional Myanmar dessert
+                        prepared with sago and palm sugar. The ingredients
+                        are cooked together to create a soft, chewy and
+                        naturally sweet dessert.
+                    </p>
+                    <p class="dessert-note">
+                        A traditional sweet that highlights the use of
+                        sago and palm sugar in Myanmar desserts.
+                    </p>
+                    <a class="back-to-top" href="#top">Back to top ↑</a>
+                </div>
+            </section>
+
+        </div>
+    </main>
+<footer class="site-footer">
+    <nav class="footer-links">
+        <a href="index.html" style="color: #79533E; text-decoration: none;">Home</a> |
+<a href="product.html" style="color: #79533E; text-decoration: none;">Dessert Gallery</a> |
+<a href="about.html" style="color: #79533E; text-decoration: none;">Our Story</a> |
+<a href="services.html" style="color: #79533E; text-decoration: none;">Dessert Culture</a> |
+<a href="blog.html" style="color: #79533E; text-decoration: none;">Sweet Recipes</a> |
+<a href="contact.html" style="color: #79533E; text-decoration: none;">Contact</a>
+    </nav>
+
+    <p class="footer-copyright">
+        Copyright &copy; Sweet Enjoyer. All rights reserved.
+    </p>
+
+    </footer>
+
+<div class="student-footer">
+    <p>Student ID: 26224550 | Name: Nway Nway Win</p>
+</div>

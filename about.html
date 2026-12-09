@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Story - Sweet Enjoyer</title>
+    <link rel="stylesheet" type="text/css" href="css/style.css">
+
+    <style>
+        body {
+            background-color: #f5ead9;
+            color: #594637;
+            font-family: Arial, sans-serif;
+            margin: 0;
+        }
+
+        .about-container {
+            max-width: 1020px;
+            margin: 35px auto;
+            padding: 0 15px;
+        }
+
+        .about-heading {
+    text-align: center;
+    background: #eadcc1;
+    border: 1px solid #d8c29c;
+    border-radius: 10px;
+    padding: 40px 35px;
+    margin-bottom: 35px;
+}
+
+.about-heading h1 {
+    color: #79513d;
+    font-family: Georgia, serif;
+    font-size: 40px;
+    margin-top: 0;
+    margin-bottom: 20px;
+}
+
+.about-heading p {
+    color: #594637;
+    font-size: 18px;
+    line-height: 1.8;
+    max-width: 1050px;
+    margin: 0 auto;
+}
+
+        .about-section {
+            display: flex;
+            align-items: center;
+            gap: 35px;
+            margin-bottom: 40px;
+            background: #fbf2e7;
+            border: 1px solid #e4d3b5;
+            border-radius: 10px;
+            overflow: hidden;
+        }
+
+        .about-section img {
+            width: 43%;
+            height: 280px;
+            object-fit: cover;
+            display: block;
+        }
+
+        .about-text {
+            flex: 1;
+            padding: 25px;
+        }
+
+        .about-text h2 {
+            color: #80513d;
+            font-family: Georgia, serif;
+            font-size: 27px;
+            margin-top: 0;
+            margin-bottom: 15px;
+        }
+
+        .about-text p {
+            font-size: 15px;
+            line-height: 1.9;
+            margin-bottom: 12px;
+        }
+
+        .about-reverse {
+            flex-direction: row-reverse;
+        }
+
+        .mission-box {
+            background: #eadcc1;
+            border: 1px solid #d8c29c;
+            border-radius: 10px;
+            text-align: center;
+            padding: 35px 45px;
+            margin: 45px 0;
+        }
+
+        .mission-box h2 {
+            color: #79513d;
+            font-family: Georgia, serif;
+            font-size: 28px;
+            margin-top: 0;
+        }
+
+        .mission-box p {
+            font-size: 16px;
+            line-height: 1.9;
+            max-width: 780px;
+            margin: 0 auto;
+        }
+
+        .gallery-link {
+            display: inline-block;
+            background: #94702d;
+            color: white;
+            text-decoration: none;
+            padding: 12px 25px;
+            border-radius: 5px;
+            margin-top: 18px;
+            font-weight: bold;
+        }
+
+        .gallery-link:hover {
+            background: #79513d;
+        }
+
+        .about-ending {
+            text-align: center;
+            color: #80513d;
+            font-family: Georgia, serif;
+            font-size: 23px;
+            font-style: italic;
+            margin: 40px 0;
+        }
+
+        .about-footer {
+            background: #eadcc1;
+            border-top: 3px solid #80513d;
+            text-align: center;
+            padding: 22px 15px;
+            margin-top: 45px;
+        }
+
+        .about-footer a {
+            color: #79513d;
+            text-decoration: none;
+            margin: 0 7px;
+        }
+
+        .about-footer a:hover {
+            text-decoration: underline;
+        }
+
+        .about-footer p {
+            margin: 10px 0 0;
+            font-size: 13px;
+        }
+
+        .student-footer {
+            background: #f5ead9;
+            text-align: center;
+            padding: 12px;
+            color: #594637;
+            font-size: 13px;
+        }
+
+        @media (max-width: 700px) {
+            .about-section,
+            .about-reverse {
+                flex-direction: column;
+            }
+
+            .about-section img {
+                width: 100%;
+                height: 230px;
+            }
+
+            .about-text {
+                padding: 22px;
+            }
+
+            .mission-box {
+                padding: 25px 18px;
+            }
+
+            .about-heading h1 {
+                font-size: 30px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Website Header -->
+    <div id="header">
+        <div>
+            <div id="logo">
+                <a href="index.html" class="sweet-logo">
+                    <span class="sweet-logo-name">Sweet Enjoyer</span>
+                    <span class="sweet-logo-tagline">Burmese Traditional Desserts</span>
+                </a>
+            </div>
+
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="product.html">Dessert Gallery</a></li>
+                <li class="current"><a href="about.html">Our Story</a></li>
+                <li><a href="services.html">Dessert Culture</a></li>
+                <li><a href="blog.html">Sweet Recipes</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- About Us Content -->
+    <main class="about-container">
+
+        <div class="about-heading">
+            <h1>Our Story</h1>
+            <p>
+                Welcome to Sweet Enjoyer, a place to discover the sweetness
+                of Myanmar through its traditional desserts, ingredients
+                and food traditions.
+            </p>
+        </div>
+
+        <!-- Section 1: Our Story -->
+        <section class="about-section">
+            <img src="images/about-desserts.jpg"
+                 alt="A selection of traditional Burmese desserts">
+
+            <div class="about-text">
+                <h2>Discover the Sweetness of Myanmar</h2>
+                <p>
+                    Myanmar is home to a wonderful variety of traditional
+                    desserts, each with its own flavour, ingredients and
+                    story. From soft rice-based sweets to refreshing
+                    coconut milk desserts, these treats are an important
+                    part of the country's food culture.
+                </p>
+                <p>
+                    Sweet Enjoyer was created to introduce these delicious
+                    traditional desserts to a wider audience and help
+                    visitors discover the sweet side of Myanmar.
+                </p>
+            </div>
+        </section>
+
+        <!-- Section 2: Ingredients and Flavours -->
+        <section class="about-section about-reverse">
+            <img src="images/ingredients.jpg"
+                 alt="Ingredients used in Burmese traditional desserts">
+
+            <div class="about-text">
+                <h2>The Ingredients Behind the Flavours</h2>
+                <p>
+                    Many Myanmar desserts use familiar local ingredients
+                    such as coconut milk, glutinous rice, palm sugar,
+                    sesame seeds and beans. These ingredients create
+                    a balance of sweetness, richness and texture.
+                </p>
+                <p>
+                    Their different combinations give each dessert
+                    its own character, making Myanmar's traditional
+                    sweets interesting to explore.
+                </p>
+            </div>
+        </section>
+
+        <!-- Section 3: Food and Traditions -->
+        <section class="about-section">
+            <img src="images/myanmar-food-festival.jpg"
+                 alt="Traditional Myanmar food and festival celebration">
+
+            <div class="about-text">
+                <h2>Desserts and Myanmar Traditions</h2>
+                <p>
+                    Traditional sweets are enjoyed in everyday life
+                    as well as during celebrations, family gatherings
+                    and special occasions. Some desserts are closely
+                    associated with seasonal festivals and cultural
+                    traditions.
+                </p>
+                <p>
+                    For example, Mont Lone Yay Paw is traditionally
+                    enjoyed during Thingyan, Myanmar's New Year water
+                    festival. Food helps bring people together and
+                    keeps cultural traditions alive.
+                </p>
+            </div>
+        </section>
+
+        <!-- Our Mission -->
+        <section class="mission-box">
+            <h2>Our Mission</h2>
+            <p>
+                Our goal is to share the beauty of Myanmar's traditional
+                desserts with people from different backgrounds. Through
+                Sweet Enjoyer, we hope to introduce local flavours,
+                celebrate food traditions and encourage everyone to
+                discover more about Myanmar's culinary heritage.
+            </p>
+
+            <a href="product.html" class="gallery-link">
+                Explore the Dessert Gallery
+            </a>
+        </section>
+
+        <p class="about-ending">
+            Discover Myanmar, one sweet at a time.
+        </p>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="about-footer">
+        <div>
+            <a href="index.html" style="color: #79533E; text-decoration: none;">Home</a> |
+<a href="product.html" style="color: #79533E; text-decoration: none;">Dessert Gallery</a> |
+<a href="about.html" style="color: #79533E; text-decoration: none;">Our Story</a> |
+<a href="services.html" style="color: #79533E; text-decoration: none;">Dessert Culture</a> |
+<a href="blog.html" style="color: #79533E; text-decoration: none;">Sweet Recipes</a> |
+<a href="contact.html" style="color: #79533E; text-decoration: none;">Contact</a>
+
+        </div>
+
+        <p>Copyright &copy; Sweet Enjoyer. All rights reserved.</p>
+    </footer>
+
+    <div class="student-footer">
+        <p>Student ID: 26224550 | Name: Nway Nway Win</p>
+    </div>
+
+</body>
+</html>

@@ -1,0 +1,869 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sweet Recipes - Sweet Enjoyer</title>
+<link rel="stylesheet" type="text/css" href="css/style.css">
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #F5E9D9;
+            color: #594638;
+            line-height: 1.7;
+        }
+
+        a {
+            color: inherit;
+        }
+
+        /* HEADER */
+        .recipe-header {
+            background: #EADBBE;
+            padding: 22px 20px;
+            text-align: center;
+            border-bottom: 3px solid #8B5E45;
+        }
+
+        .site-logo {
+            font-family: Georgia, serif;
+            font-size: 34px;
+            font-weight: bold;
+            color: #79533E;
+            margin: 0 0 5px;
+        }
+
+        .site-tagline {
+            margin: 0 0 20px;
+            color: #80634D;
+            font-style: italic;
+        }
+
+        .main-nav {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 12px 25px;
+        }
+
+        .main-nav a {
+            text-decoration: none;
+            font-weight: bold;
+            color: #79533E;
+            padding: 6px 4px;
+        }
+
+        .main-nav a:hover,
+        .main-nav a.current {
+            color: #A47732;
+            text-decoration: underline;
+        }
+
+        /* INTRODUCTION */
+        .recipe-intro {
+            max-width: 1100px;
+            margin: 35px auto;
+            padding: 35px 25px;
+            text-align: center;
+            background: #EADBBE;
+            border: 1px solid #D8C69F;
+            border-radius: 12px;
+        }
+
+        .recipe-intro h1 {
+            color: #79533E;
+            font-family: Georgia, serif;
+            font-size: 36px;
+            margin: 0 0 12px;
+        }
+
+        .recipe-intro p {
+            font-size: 17px;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        /* RECIPE GRID */
+        .recipe-container {
+            max-width: 1100px;
+            margin: 0 auto 50px;
+            padding: 0 20px;
+        }
+
+        .recipe-heading {
+            text-align: center;
+            color: #79533E;
+            font-family: Georgia, serif;
+            font-size: 27px;
+            margin: 35px 0 25px;
+        }
+
+        .recipe-grid {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 28px;
+        }
+
+        .recipe-card {
+            background: #FFF9F0;
+            border: 1px solid #E1D1B8;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 3px 10px rgba(80, 55, 35, 0.08);
+        }
+
+        .recipe-card img {
+            display: block;
+            width: 100%;
+            height: 230px;
+            object-fit: cover;
+            background: #EADBBE;
+        }
+
+        .recipe-content {
+            padding: 20px;
+        }
+
+        .recipe-number {
+            color: #A47732;
+            font-size: 13px;
+            font-weight: bold;
+            letter-spacing: 1px;
+        }
+
+        .recipe-content h3 {
+            color: #79533E;
+            font-family: Georgia, serif;
+            font-size: 23px;
+            margin: 5px 0 10px;
+        }
+
+        .recipe-description {
+            margin: 0 0 15px;
+        }
+
+        .recipe-time {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px 18px;
+            font-size: 14px;
+            color: #80634D;
+            margin-bottom: 16px;
+        }
+
+        .recipe-card details {
+            border-top: 1px solid #E1D1B8;
+            padding-top: 13px;
+        }
+
+        .recipe-card summary {
+            cursor: pointer;
+            color: #79533E;
+            font-weight: bold;
+            padding: 7px 0;
+        }
+
+        .recipe-card summary:hover {
+            color: #A47732;
+        }
+
+        .recipe-card h4 {
+            color: #79533E;
+            margin: 18px 0 8px;
+        }
+
+        .recipe-card ul,
+        .recipe-card ol {
+            padding-left: 22px;
+        }
+
+        .recipe-card li {
+            margin-bottom: 7px;
+        }
+
+        .recipe-tip {
+            background: #F0E3CB;
+            border-left: 4px solid #A47732;
+            padding: 12px;
+            margin-top: 15px;
+            border-radius: 4px;
+            font-size: 14px;
+        }
+
+        /* CLOSING MESSAGE */
+        .recipe-ending {
+            text-align: center;
+            padding: 30px 20px 45px;
+            color: #79533E;
+            font-family: Georgia, serif;
+            font-size: 21px;
+            font-style: italic;
+        }
+
+        /* FOOTER */
+        .recipe-footer {
+            background: #EADBBE;
+            border-top: 3px solid #8B5E45;
+            text-align: center;
+            padding: 25px 20px;
+        }
+
+        .footer-nav {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 10px 16px;
+            margin-bottom: 15px;
+        }
+
+        .footer-nav a {
+            text-decoration: none;
+            color: #79533E;
+        }
+
+        .footer-nav a:hover {
+            text-decoration: underline;
+        }
+
+        .copyright {
+            margin: 0;
+            font-size: 14px;
+        }
+
+        .student-footer {
+            text-align: center;
+            padding: 15px 20px;
+            font-size: 14px;
+            background: transparent;
+        }
+
+        @media (max-width: 700px) {
+            .recipe-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .recipe-intro h1 {
+                font-size: 29px;
+            }
+
+            .recipe-card img {
+                height: 220px;
+            }
+
+            .site-logo {
+                font-size: 29px;
+            }
+        }
+    </style>
+</head>
+<body>
+   <!-- WEBSITE HEADER -->
+<div id="header">
+    <div>
+        <div id="logo">
+            <a href="index.html" class="sweet-logo">
+                <span class="sweet-logo-name">Sweet Enjoyer</span>
+                <span class="sweet-logo-tagline">Burmese Traditional Desserts</span>
+            </a>
+        </div>
+
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="product.html">Dessert Gallery</a></li>
+            <li><a href="about.html">Our Story</a></li>
+            <li><a href="services.html">Dessert Culture</a></li>
+            <li class="current"><a href="blog.html">Sweet Recipes</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </div>
+</div>
+<!-- END WEBSITE HEADER -->
+
+    <!-- INTRODUCTION -->
+    <section class="recipe-intro">
+        <h1>Traditional Burmese Sweet Recipes</h1>
+        <p>
+            Bring the taste of Myanmar into your kitchen! Explore ten
+            traditional Burmese desserts and learn how to prepare them
+            with ingredients and simple step-by-step instructions.
+            Whether you are familiar with Burmese cooking or trying it
+            for the first time, there is something sweet for everyone.
+        </p>
+    </section>
+
+    <!-- RECIPE COLLECTION -->
+    <main class="recipe-container">
+
+        <h2 class="recipe-heading">Explore Our Sweet Recipes</h2>
+
+        <div class="recipe-grid">
+
+            <!-- 1. MONT LONE YAY PAW -->
+            <article class="recipe-card">
+                <img src="images/mote lone yay paw.receipe.jpeg"
+                     alt="Traditional Burmese Mont Lone Yay Paw rice balls">
+
+                <div class="recipe-content">
+                    <span class="recipe-number">RECIPE 01</span>
+                    <h3>Mont Lone Yay Paw</h3>
+
+                    <p class="recipe-description">
+                        Soft and chewy rice balls filled with palm sugar,
+                        traditionally enjoyed during the Thingyan festival.
+                    </p>
+
+                    <div class="recipe-time">
+                        <span>Preparation: 25 mins</span>
+                        <span>Cooking: 15 mins</span>
+                    </div>
+
+                    <details>
+                        <summary>View Full Recipe</summary>
+
+                        <h4>Ingredients</h4>
+                        <ul>
+                            <li>2 cups glutinous rice flour</li>
+                            <li>1/2 cup rice flour</li>
+                            <li>Approximately 1 cup warm water</li>
+                            <li>100 g palm sugar, cut into small pieces</li>
+                            <li>1/2 cup freshly grated coconut</li>
+                            <li>A pinch of salt</li>
+                        </ul>
+
+                        <h4>Instructions</h4>
+                        <ol>
+                            <li>Mix the glutinous rice flour and rice flour in a bowl.</li>
+                            <li>Add warm water gradually and knead until a soft, smooth dough forms.</li>
+                            <li>Take a small piece of dough and flatten it in your palm.</li>
+                            <li>Place a small piece of palm sugar in the centre and carefully seal the dough around it.</li>
+                            <li>Roll into a smooth ball.</li>
+                            <li>Bring a large pot of water to a boil and gently add the rice balls.</li>
+                            <li>When the balls float to the surface, cook for another minute and remove them with a slotted spoon.</li>
+                            <li>Serve warm with grated coconut and a little salt.</li>
+                        </ol>
+
+                        <div class="recipe-tip">
+                            <strong>Tip:</strong> Make sure the dough is sealed properly so the palm sugar does not leak out.
+                        </div>
+                    </details>
+                </div>
+            </article>
+
+            <!-- 2. SHWE YIN AYE -->
+            <article class="recipe-card">
+                <img src="images/Swhe-Yin-Aye.receipe.webp"
+                     alt="Burmese Shwe Yin Aye coconut milk dessert">
+
+                <div class="recipe-content">
+                    <span class="recipe-number">RECIPE 02</span>
+                    <h3>Shwe Yin Aye</h3>
+
+                    <p class="recipe-description">
+                        A refreshing Burmese dessert made with coconut milk,
+                        soft jelly, sago, bread and other sweet ingredients.
+                    </p>
+
+                    <div class="recipe-time">
+                        <span>Preparation: 25 mins</span>
+                        <span>Cooking: 20 mins</span>
+                    </div>
+
+                    <details>
+                        <summary>View Full Recipe</summary>
+
+                        <h4>Ingredients</h4>
+                        <ul>
+                            <li>2 cups coconut milk</li>
+                            <li>1 cup water</li>
+                            <li>1/3 cup sugar</li>
+                            <li>1/4 cup small sago pearls</li>
+                            <li>1 cup agar jelly, cut into strips</li>
+                            <li>2 slices white bread, cut into cubes</li>
+                            <li>1/2 cup cooked tapioca pearls or other soft dessert toppings</li>
+                            <li>A pinch of salt</li>
+                            <li>Crushed ice</li>
+                        </ul>
+
+                        <h4>Instructions</h4>
+                        <ol>
+                            <li>Cook the sago pearls in boiling water until mostly translucent, then drain and rinse.</li>
+                            <li>Heat coconut milk, water, sugar and salt gently in a saucepan.</li>
+                            <li>Stir until the sugar dissolves. Do not let the coconut milk boil rapidly.</li>
+                            <li>Allow the coconut milk mixture to cool.</li>
+                            <li>Prepare the jelly and cut it into small strips.</li>
+                            <li>Place bread cubes, jelly and cooked sago into serving bowls.</li>
+                            <li>Pour the cooled coconut milk mixture over the ingredients.</li>
+                            <li>Add crushed ice and serve immediately.</li>
+                        </ol>
+
+                        <div class="recipe-tip">
+                            <strong>Tip:</strong> Chill the coconut milk before serving for a more refreshing dessert.
+                        </div>
+                    </details>
+                </div>
+            </article>
+
+            <!-- 3. MONT LET SAUNG -->
+            <article class="recipe-card">
+                <img src="images/mote let saung.recepie.jpg"
+                     alt="Traditional Burmese Mont Let Saung dessert">
+
+                <div class="recipe-content">
+                    <span class="recipe-number">RECIPE 03</span>
+                    <h3>Mont Let Saung</h3>
+
+                    <p class="recipe-description">
+                        A popular Burmese coconut dessert featuring soft
+                        rice-flour pieces served in sweet coconut milk.
+                    </p>
+
+                    <div class="recipe-time">
+                        <span>Preparation: 25 mins</span>
+                        <span>Cooking: 20 mins</span>
+                    </div>
+
+                    <details>
+                        <summary>View Full Recipe</summary>
+
+                        <h4>Ingredients</h4>
+                        <ul>
+                            <li>1 cup rice flour</li>
+                            <li>2 tablespoons tapioca starch</li>
+                            <li>Approximately 1/2 cup water</li>
+                            <li>1 cup coconut milk</li>
+                            <li>1/2 cup water for the syrup</li>
+                            <li>100 g palm sugar</li>
+                            <li>A pinch of salt</li>
+                            <li>Crushed ice</li>
+                        </ul>
+
+                        <h4>Instructions</h4>
+                        <ol>
+                            <li>Mix rice flour and tapioca starch in a bowl.</li>
+                            <li>Add water gradually and knead into a soft dough.</li>
+                            <li>Shape the dough into small pieces or short strips.</li>
+                            <li>Bring water to a boil and cook the pieces until they float.</li>
+                            <li>Remove them and place them in cool water.</li>
+                            <li>In another saucepan, dissolve palm sugar in water over low heat.</li>
+                            <li>Warm the coconut milk separately with a pinch of salt.</li>
+                            <li>Serve the cooked rice pieces with palm sugar syrup and coconut milk over crushed ice.</li>
+                        </ol>
+
+                        <div class="recipe-tip">
+                            <strong>Tip:</strong> Adjust the sweetness by adding more or less palm sugar syrup.
+                        </div>
+                    </details>
+                </div>
+            </article>
+
+            <!-- 4. SANWIN MAKIN -->
+            <article class="recipe-card">
+                <img src="images/sanwin makin.receipe.jpeg"
+                     alt="Burmese Sanwin Makin semolina cake">
+
+                <div class="recipe-content">
+                    <span class="recipe-number">RECIPE 04</span>
+                    <h3>Sanwin Makin</h3>
+
+                    <p class="recipe-description">
+                        A rich Burmese semolina cake made with coconut milk,
+                        sugar and oil, often topped with poppy seeds.
+                    </p>
+
+                    <div class="recipe-time">
+                        <span>Preparation: 20 mins</span>
+                        <span>Cooking: 45 mins</span>
+                    </div>
+
+                    <details>
+                        <summary>View Full Recipe</summary>
+
+                        <h4>Ingredients</h4>
+                        <ul>
+                            <li>1 cup semolina</li>
+                            <li>1 cup coconut milk</li>
+                            <li>1/2 cup sugar</li>
+                            <li>1/4 cup neutral cooking oil</li>
+                            <li>2 eggs</li>
+                            <li>1/4 teaspoon salt</li>
+                            <li>1/4 teaspoon baking powder</li>
+                            <li>1 tablespoon poppy seeds</li>
+                        </ul>
+
+                        <h4>Instructions</h4>
+                        <ol>
+                            <li>Preheat the oven to 180°C.</li>
+                            <li>Combine semolina, sugar, salt and baking powder.</li>
+                            <li>In another bowl, mix coconut milk, eggs and oil.</li>
+                            <li>Gradually combine the wet and dry ingredients.</li>
+                            <li>Let the mixture rest for about 15 minutes so the semolina absorbs moisture.</li>
+                            <li>Pour into a greased baking tray.</li>
+                            <li>Sprinkle poppy seeds over the surface.</li>
+                            <li>Bake for approximately 35–45 minutes until golden and set.</li>
+                            <li>Cool before cutting into squares.</li>
+                        </ol>
+
+                        <div class="recipe-tip">
+                            <strong>Tip:</strong> Allow the cake to cool completely before slicing to help it hold its shape.
+                        </div>
+                    </details>
+                </div>
+            </article>
+
+            <!-- 5. KYAUK KYAW -->
+            <article class="recipe-card">
+                <img src="images/kyauk kyaw.recepie.jpg"
+                     alt="Burmese Kyauk Kyaw coconut jelly dessert">
+
+                <div class="recipe-content">
+                    <span class="recipe-number">RECIPE 05</span>
+                    <h3>Kyauk Kyaw</h3>
+
+                    <p class="recipe-description">
+                        A beautiful layered Burmese coconut jelly with a
+                        clear jelly layer and a creamy coconut layer.
+                    </p>
+
+                    <div class="recipe-time">
+                        <span>Preparation: 15 mins</span>
+                        <span>Cooking: 15 mins</span>
+                    </div>
+
+                    <details>
+                        <summary>View Full Recipe</summary>
+
+                        <h4>Ingredients</h4>
+                        <ul>
+                            <li>2 cups coconut water</li>
+                            <li>1 cup coconut milk</li>
+                            <li>1/2 cup sugar, adjusted to taste</li>
+                            <li>2 tablespoons agar-agar powder</li>
+                            <li>1/4 teaspoon salt</li>
+                        </ul>
+
+                        <h4>Instructions</h4>
+                        <ol>
+                            <li>Divide the agar-agar powder into two equal portions.</li>
+                            <li>Mix one portion with coconut water and half the sugar.</li>
+                            <li>Bring to a gentle boil while stirring until the agar-agar dissolves.</li>
+                            <li>Pour into a shallow mould and allow the layer to partially set.</li>
+                            <li>Mix the remaining agar-agar with coconut milk, remaining sugar and salt.</li>
+                            <li>Heat while stirring until completely dissolved.</li>
+                            <li>Carefully pour the coconut milk mixture over the first layer.</li>
+                            <li>Allow to cool, then refrigerate until fully set.</li>
+                            <li>Cut into pieces and serve chilled.</li>
+                        </ol>
+
+                        <div class="recipe-tip">
+                            <strong>Tip:</strong> Pour the second layer while it is warm but not boiling, so the layers can stick together.
+                        </div>
+                    </details>
+                </div>
+            </article>
+
+            <!-- 6. BEIN MONT -->
+            <article class="recipe-card">
+                <img src="images/bein mote.receipes.jpeg"
+                     alt="Burmese Bein Mont traditional rice pancake">
+
+                <div class="recipe-content">
+                    <span class="recipe-number">RECIPE 06</span>
+                    <h3>Bein Mont</h3>
+
+                    <p class="recipe-description">
+                        A traditional Burmese rice pancake with a soft centre,
+                        crispy edges and toppings such as coconut and sesame.
+                    </p>
+
+                    <div class="recipe-time">
+                        <span>Preparation: 20 mins</span>
+                        <span>Cooking: 20 mins</span>
+                    </div>
+
+                    <details>
+                        <summary>View Full Recipe</summary>
+
+                        <h4>Ingredients</h4>
+                        <ul>
+                            <li>1 cup rice flour</li>
+                            <li>1/4 cup glutinous rice flour</li>
+                            <li>1/3 cup coconut milk</li>
+                            <li>1/3 cup water, approximately</li>
+                            <li>3 tablespoons sugar</li>
+                            <li>1/2 teaspoon baking powder</li>
+                            <li>2 tablespoons grated coconut</li>
+                            <li>1 tablespoon sesame seeds</li>
+                            <li>2 tablespoons chopped roasted peanuts</li>
+                            <li>Oil for cooking</li>
+                        </ul>
+
+                        <h4>Instructions</h4>
+                        <ol>
+                            <li>Combine rice flour, glutinous rice flour, sugar and baking powder.</li>
+                            <li>Add coconut milk and water gradually, mixing into a thick but pourable batter.</li>
+                            <li>Let the batter rest for about 15 minutes.</li>
+                            <li>Heat a lightly oiled non-stick pan over low to medium heat.</li>
+                            <li>Pour a small amount of batter into the pan.</li>
+                            <li>Sprinkle grated coconut, sesame seeds and peanuts on top.</li>
+                            <li>Cover and cook until the centre is set and the bottom is golden.</li>
+                            <li>Remove carefully and serve warm.</li>
+                        </ol>
+
+                        <div class="recipe-tip">
+                            <strong>Tip:</strong> Keep the heat moderate so the pancake cooks through without burning underneath.
+                        </div>
+                    </details>
+                </div>
+            </article>
+
+            <!-- 7. HTOE MONT -->
+            <article class="recipe-card">
+                <img src="images/htoe mont.receipe.jpg"
+                     alt="Traditional Burmese Htoe Mont sweet sticky rice cake">
+
+                <div class="recipe-content">
+                    <span class="recipe-number">RECIPE 07</span>
+                    <h3>Htoe Mont</h3>
+
+                    <p class="recipe-description">
+                        A sweet and chewy Burmese sticky rice cake commonly
+                        prepared with coconut, raisins and roasted nuts.
+                    </p>
+
+                    <div class="recipe-time">
+                        <span>Preparation: 20 mins</span>
+                        <span>Cooking: 50 mins</span>
+                    </div>
+
+                    <details>
+                        <summary>View Full Recipe</summary>
+
+                        <h4>Ingredients</h4>
+                        <ul>
+                            <li>2 cups glutinous rice flour</li>
+                            <li>1 cup coconut milk</li>
+                            <li>3/4 cup palm sugar</li>
+                            <li>1/2 cup water</li>
+                            <li>1/4 cup neutral cooking oil</li>
+                            <li>1/4 cup raisins</li>
+                            <li>1/4 cup roasted peanuts or cashews</li>
+                            <li>2 tablespoons sesame seeds</li>
+                        </ul>
+
+                        <h4>Instructions</h4>
+                        <ol>
+                            <li>Dissolve palm sugar in water over low heat and allow it to cool slightly.</li>
+                            <li>Mix glutinous rice flour with coconut milk and the palm sugar syrup.</li>
+                            <li>Stir until you have a smooth, thick batter.</li>
+                            <li>Heat oil in a heavy non-stick pan over low heat.</li>
+                            <li>Add the mixture and stir continuously to prevent sticking.</li>
+                            <li>Continue cooking until the mixture thickens and becomes sticky and glossy.</li>
+                            <li>Mix in the raisins and some of the roasted nuts.</li>
+                            <li>Transfer to a greased tray and flatten the surface.</li>
+                            <li>Sprinkle sesame seeds and remaining nuts on top.</li>
+                            <li>Allow to cool before cutting into pieces.</li>
+                        </ol>
+
+                        <div class="recipe-tip">
+                            <strong>Tip:</strong> Stir patiently over low heat. This helps the mixture cook evenly and develop its chewy texture.
+                        </div>
+                    </details>
+                </div>
+            </article>
+
+            <!-- 8. HTAMANE -->
+            <article class="recipe-card">
+                <img src="images/htamane.receipe.jpeg"
+                     alt="Traditional Burmese Htamane sticky rice dessert">
+
+                <div class="recipe-content">
+                    <span class="recipe-number">RECIPE 08</span>
+                    <h3>Htamane</h3>
+
+                    <p class="recipe-description">
+                        A traditional sticky rice dish prepared with coconut,
+                        peanuts, sesame seeds and ginger, especially associated
+                        with the Htamane festival.
+                    </p>
+
+                    <div class="recipe-time">
+                        <span>Preparation: 30 mins</span>
+                        <span>Cooking: 60–90 mins</span>
+                    </div>
+
+                    <details>
+                        <summary>View Full Recipe</summary>
+
+                        <h4>Ingredients</h4>
+                        <ul>
+                            <li>2 cups glutinous rice</li>
+                            <li>1/2 cup grated coconut</li>
+                            <li>1/3 cup roasted peanuts</li>
+                            <li>3 tablespoons sesame seeds</li>
+                            <li>1/4 cup cooking oil</li>
+                            <li>2 tablespoons sliced ginger</li>
+                            <li>1/2 teaspoon salt</li>
+                            <li>Water for soaking and cooking</li>
+                        </ul>
+
+                        <h4>Instructions</h4>
+                        <ol>
+                            <li>Wash the glutinous rice and soak it for at least 4 hours or overnight.</li>
+                            <li>Drain the rice.</li>
+                            <li>Steam the rice until tender and sticky.</li>
+                            <li>Heat oil in a large heavy pan and gently fry the ginger.</li>
+                            <li>Add grated coconut and stir until fragrant.</li>
+                            <li>Add the cooked sticky rice and salt.</li>
+                            <li>Mix and fold the rice thoroughly with the coconut mixture.</li>
+                            <li>Continue stirring and folding until everything is well combined.</li>
+                            <li>Add roasted peanuts and sesame seeds.</li>
+                            <li>Serve warm, with extra sesame seeds on top.</li>
+                        </ol>
+
+                        <div class="recipe-tip">
+                            <strong>Tip:</strong> Traditional Htamane is prepared by repeatedly folding and mixing sticky rice. It is easier to prepare with help from another person.
+                        </div>
+                    </details>
+                </div>
+            </article>
+
+            <!-- 9. MOTE SI KYAW -->
+            <article class="recipe-card">
+                <img src="images/mote si kyaw.recepie.webp"
+                     alt="Burmese Mote Si Kyaw traditional fried snack">
+
+                <div class="recipe-content">
+                    <span class="recipe-number">RECIPE 09</span>
+                    <h3>Mote Si Kyaw</h3>
+
+                    <p class="recipe-description">
+                        A traditional Burmese sweet snack with a golden,
+                        lightly crisp exterior and a soft, chewy centre.
+                    </p>
+
+                    <div class="recipe-time">
+                        <span>Preparation: 20 mins</span>
+                        <span>Cooking: 20 mins</span>
+                    </div>
+
+                    <details>
+                        <summary>View Full Recipe</summary>
+
+                        <h4>Ingredients</h4>
+                        <ul>
+                            <li>1 cup rice flour</li>
+                            <li>1/2 cup glutinous rice flour</li>
+                            <li>1/4 cup sugar</li>
+                            <li>1/2 cup coconut milk</li>
+                            <li>1/4 cup water, as needed</li>
+                            <li>1/4 teaspoon salt</li>
+                            <li>Oil for shallow frying</li>
+                            <li>Sesame seeds for topping</li>
+                        </ul>
+
+                        <h4>Instructions</h4>
+                        <ol>
+                            <li>Mix rice flour, glutinous rice flour, sugar and salt.</li>
+                            <li>Add coconut milk and enough water to make a thick dough.</li>
+                            <li>Knead until the mixture is smooth and easy to shape.</li>
+                            <li>Divide into small portions and flatten each portion gently.</li>
+                            <li>Heat a shallow layer of oil in a frying pan.</li>
+                            <li>Fry the pieces over medium-low heat until golden on both sides.</li>
+                            <li>Remove and place on paper towels to drain excess oil.</li>
+                            <li>Sprinkle with sesame seeds and serve warm.</li>
+                        </ol>
+
+                        <div class="recipe-tip">
+                            <strong>Tip:</strong> The exact texture and preparation can vary by local recipe. Adjust the water gradually rather than adding it all at once.
+                        </div>
+                    </details>
+                </div>
+            </article>
+
+            <!-- 10. THARGU PYIN -->
+            <article class="recipe-card">
+                <img src="images/thargu pyin.receipe.jpg"
+                     alt="Burmese Thargu Pyin sago coconut dessert">
+
+                <div class="recipe-content">
+                    <span class="recipe-number">RECIPE 10</span>
+                    <h3>Thargu Pyin</h3>
+
+                    <p class="recipe-description">
+                        A soft and sweet Burmese sago dessert, usually
+                        prepared with coconut milk and a gently sweetened
+                        pudding-like texture.
+                    </p>
+
+                    <div class="recipe-time">
+                        <span>Preparation: 10 mins</span>
+                        <span>Cooking: 25 mins</span>
+                    </div>
+
+                    <details>
+                        <summary>View Full Recipe</summary>
+
+                        <h4>Ingredients</h4>
+                        <ul>
+                            <li>1/2 cup small sago pearls</li>
+                            <li>2 cups water</li>
+                            <li>1 cup coconut milk</li>
+                            <li>1/3 cup sugar</li>
+                            <li>1/4 teaspoon salt</li>
+                            <li>1 tablespoon grated coconut (optional)</li>
+                        </ul>
+
+                        <h4>Instructions</h4>
+                        <ol>
+                            <li>Rinse the sago pearls briefly with water.</li>
+                            <li>Bring 2 cups of water to a boil in a saucepan.</li>
+                            <li>Add the sago and stir frequently to prevent sticking.</li>
+                            <li>Cook until the pearls become mostly translucent.</li>
+                            <li>Add sugar and salt, stirring until dissolved.</li>
+                            <li>Pour in the coconut milk and cook gently for a few more minutes.</li>
+                            <li>Remove from the heat when the mixture becomes thick and creamy.</li>
+                            <li>Serve warm or chill before serving.</li>
+                            <li>Add grated coconut on top if desired.</li>
+                        </ol>
+
+                        <div class="recipe-tip">
+                            <strong>Tip:</strong> Sago thickens as it cools. Add a little warm water or coconut milk if it becomes too thick.
+                        </div>
+                    </details>
+                </div>
+            </article>
+
+        </div>
+    </main>
+
+    <!-- CLOSING MESSAGE -->
+    <section class="recipe-ending">
+        Every recipe tells a story. Share the sweetness of Myanmar.
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="recipe-footer">
+        <nav class="footer-nav">
+            <a href="index.html" style="color: #79533E; text-decoration: none;">Home</a> |
+<a href="product.html" style="color: #79533E; text-decoration: none;">Dessert Gallery</a> |
+<a href="about.html" style="color: #79533E; text-decoration: none;">Our Story</a> |
+<a href="services.html" style="color: #79533E; text-decoration: none;">Dessert Culture</a> |
+<a href="blog.html" style="color: #79533E; text-decoration: none;">Sweet Recipes</a> |
+<a href="contact.html" style="color: #79533E; text-decoration: none;">Contact</a>
+        </nav>
+
+        <p class="copyright">
+            Copyright &copy; Sweet Enjoyer. All rights reserved.
+        </p>
+    </footer>
+
+    <div class="student-footer">
+        <p>Student ID: 26224550 | Name: Nway Nway Win</p>
+    </div>
+
+</body>

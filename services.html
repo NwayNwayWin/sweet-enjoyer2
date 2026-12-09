@@ -1,0 +1,408 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dessert Culture - Sweet Enjoyer</title>
+    <link rel="stylesheet" type="text/css" href="css/style.css">
+
+    <style>
+        body {
+            background-color: #f5ead9;
+            color: #594638;
+            font-family: Arial, sans-serif;
+        }
+
+        .culture-page {
+            max-width: 1160px;
+            margin: 45px auto;
+            padding: 0 20px;
+        }
+
+        .culture-intro {
+    background-color: #eadbbd;
+    border: 1px solid #d7c49d;
+    border-radius: 12px;
+    text-align: center;
+    padding: 45px 35px;
+    margin-bottom: 45px;
+}
+
+.culture-intro h1 {
+    color: #795640;
+    font-family: Georgia, serif;
+    font-size: 38px;
+    margin: 0 0 20px;
+}
+
+.culture-intro p {
+    color: #594638;
+    font-family: Arial, sans-serif;
+    font-size: 18px;
+    line-height: 1.8;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+        .culture-section {
+            background-color: #fff8ef;
+            border: 1px solid #e5d4b8;
+            border-radius: 12px;
+            padding: 32px;
+            margin-bottom: 30px;
+        }
+
+        .culture-section h2 {
+            color: #795640;
+            font-size: 28px;
+            margin-bottom: 18px;
+        }
+
+        .section-description {
+            font-size: 16px;
+            line-height: 1.8;
+            margin-bottom: 25px;
+        }
+
+        .culture-images {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 25px;
+        }
+
+        .culture-image-card {
+            background-color: #f7eddf;
+            border-radius: 10px;
+            overflow: hidden;
+            border: 1px solid #e4d2b5;
+        }
+
+        .culture-image-card img {
+            width: 100%;
+            height: 260px;
+            object-fit: cover;
+            display: block;
+        }
+
+        .image-caption {
+            padding: 20px;
+        }
+
+        .image-caption h3 {
+            color: #795640;
+            font-size: 20px;
+            margin: 0 0 12px;
+        }
+
+        .image-caption p {
+            font-size: 15px;
+            line-height: 1.8;
+            margin: 0;
+        }
+
+        .recipe-invitation {
+            background-color: #eadbbd;
+            border: 1px solid #d7c49d;
+            border-radius: 12px;
+            text-align: center;
+            padding: 45px 25px;
+            margin-top: 40px;
+        }
+
+        .recipe-invitation h2 {
+            color: #795640;
+            font-size: 30px;
+            margin-bottom: 18px;
+        }
+
+        .recipe-invitation p {
+            font-size: 17px;
+            line-height: 1.8;
+            margin-bottom: 25px;
+        }
+
+        .recipe-button {
+            display: inline-block;
+            background-color: #98712f;
+            color: white;
+            text-decoration: none;
+            padding: 15px 28px;
+            border-radius: 6px;
+            font-weight: bold;
+        }
+
+        .recipe-button:hover {
+            background-color: #795640;
+        }
+
+        .culture-ending {
+            text-align: center;
+            color: #795640;
+            font-size: 23px;
+            font-style: italic;
+            margin: 45px 0;
+        }
+
+        .student-footer {
+            background-color: #eadbbd;
+            color: #594638;
+            text-align: center;
+            padding: 15px;
+            font-size: 14px;
+            clear: both;
+        }
+
+        @media (max-width: 700px) {
+            .culture-images {
+                grid-template-columns: 1fr;
+            }
+
+            .culture-section {
+                padding: 22px;
+            }
+
+            .culture-intro h1 {
+                font-size: 30px;
+            }
+
+            .culture-image-card img {
+                height: 230px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <div id="header">
+        <div>
+            <div id="logo">
+                <a href="index.html" class="sweet-logo">
+                    <span class="sweet-logo-name">Sweet Enjoyer</span>
+                    <span class="sweet-logo-tagline">Burmese Traditional Desserts</span>
+                </a>
+            </div>
+
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="product.html">Dessert Gallery</a></li>
+                <li><a href="about.html">Our Story</a></li>
+                <li class="current"><a href="services.html">Dessert Culture</a></li>
+                <li><a href="blog.html">Sweet Recipes</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- MAIN CONTENT -->
+    <main class="culture-page">
+
+        <div class="culture-intro">
+            <h1>Dessert Culture in Myanmar</h1>
+            <p>
+                Burmese desserts are more than just sweet treats. They are part
+                of everyday life, celebrations and special moments shared with
+                family, friends and the wider community.
+            </p>
+        </div>
+
+        <!-- SECTION 1 -->
+        <section class="culture-section">
+            <h2>Burmese Dessert Culture</h2>
+            <p class="section-description">
+                Traditional desserts have an important place in Myanmar's
+                food culture. People enjoy them as afternoon snacks, after
+                meals and during visits with family and friends. From local
+                street stalls to traditional markets, Burmese sweets are
+                part of everyday life.
+            </p>
+
+            <div class="culture-images">
+                <div class="culture-image-card">
+                    <img src="images/dessert on street.webp" alt="Traditional Burmese dessert street stall">
+                    <div class="image-caption">
+                        <h3>Sweet Treats on the Streets</h3>
+                        <p>
+                            Local street stalls offer a variety of traditional
+                            sweets for people to enjoy throughout the day.
+                            These familiar stalls are an important part of
+                            everyday food culture in Myanmar.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="culture-image-card">
+                    <img src="images/street dessert.jpg" alt="Burmese traditional dessert market">
+                    <div class="image-caption">
+                        <h3>Markets Full of Flavours</h3>
+                        <p>
+                            Traditional markets bring together different
+                            desserts, ingredients and local sellers. Visitors
+                            can discover many kinds of Burmese sweets in one
+                            place.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 2 -->
+        <section class="culture-section">
+            <h2>Desserts and Festivals</h2>
+            <p class="section-description">
+                Food is an important part of celebrations in Myanmar.
+                Traditional sweets make festivals and special occasions
+                even more memorable, bringing families and communities
+                together.
+            </p>
+
+            <div class="culture-images">
+                <div class="culture-image-card">
+                    <img src="images/thingyan festival.jpg" alt="Thingyan water festival in Myanmar">
+                    <div class="image-caption">
+                        <h3>Thingyan – Myanmar New Year</h3>
+                        <p>
+                            During Thingyan, people celebrate the Myanmar New
+                            Year by visiting friends, sharing food and enjoying
+                            festive treats. Mont Lone Yay Paw is one traditional
+                            sweet associated with this celebration.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="culture-image-card">
+                    <img src="images/thadingyut.jpg" alt="Thadingyut festival celebration">
+                    <div class="image-caption">
+                        <h3>Thadingyut – Festival of Lights</h3>
+                        <p>
+                            Thadingyut is a time for families to gather, pay
+                            respect to elders and share food. Sweet treats are
+                            often enjoyed when visiting relatives and loved ones.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 3 -->
+        <section class="culture-section">
+            <h2>A Taste Shared by Generations</h2>
+            <p class="section-description">
+                Burmese dessert traditions are often passed down through
+                families. Older generations share their knowledge and
+                preparation methods with younger family members, keeping
+                familiar flavours and traditions alive.
+            </p>
+
+            <div class="culture-images">
+                <div class="culture-image-card">
+                    <img src="images/learning mote lone yay paw.webp" alt="Family preparing traditional Burmese desserts">
+                    <div class="image-caption">
+                        <h3>Learning from Family</h3>
+                        <p>
+                            Preparing traditional sweets can be a family
+                            activity. Children and younger relatives learn by
+                            watching and helping older family members prepare
+                            familiar desserts.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="culture-image-card">
+                    <img src="images/htamane' festival .jpg" alt="Traditional desserts shared with family">
+                    <div class="image-caption">
+                        <h3>Keeping Traditions Alive</h3>
+                        <p>
+                            Family recipes carry memories from one generation
+                            to another. Making and sharing these desserts helps
+                            younger generations appreciate their food heritage.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 4 -->
+        <section class="culture-section">
+            <h2>The Sweetness of Community</h2>
+            <p class="section-description">
+                Sharing desserts is a simple way for people to connect.
+                Whether at neighbourhood gatherings, community events or
+                visits with friends, traditional sweets often bring people
+                closer together.
+            </p>
+
+            <div class="culture-images">
+                <div class="culture-image-card">
+                    <img src="images/community.jpg" alt="People sharing food at a community gathering">
+                    <div class="image-caption">
+                        <h3>Sharing with Others</h3>
+                        <p>
+                            Offering food to guests is a familiar way to show
+                            kindness and hospitality. Traditional desserts
+                            are often shared during visits, gatherings and
+                            special occasions.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="culture-image-card">
+                    <img src="images/local shop.webp" alt="Local Burmese dessert sellers">
+                    <div class="image-caption">
+                        <h3>Local Sellers, Local Connections</h3>
+                        <p>
+                            Dessert sellers and small food businesses are part
+                            of local neighbourhood life. Their traditional
+                            sweets connect customers with familiar flavours
+                            and local food traditions.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- LINK TO SWEET RECIPES -->
+        <div class="recipe-invitation">
+            <h2>Do You Want to Try It Yourself?</h2>
+            <p>
+                Feeling inspired to make your own Burmese desserts?
+                Discover our collection of traditional recipes and follow
+                simple, step-by-step instructions to recreate these sweet
+                treats at home.
+            </p>
+            <a href="blog.html" class="recipe-button">Explore Sweet Recipes</a>
+        </div>
+
+        <p class="culture-ending">
+            Discover the traditions behind every sweet.
+        </p>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer style="width: 100%; box-sizing: border-box; clear: both; border-top: 3px solid #8B5E45; background: #EAD9B9; padding: 28px 20px 20px; text-align: center;">
+
+    <nav style="display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 12px 24px; margin-bottom: 18px;">
+
+        <a href="index.html" style="color: #79533E; text-decoration: none;">Home</a> |
+<a href="product.html" style="color: #79533E; text-decoration: none;">Dessert Gallery</a> |
+<a href="about.html" style="color: #79533E; text-decoration: none;">Our Story</a> |
+<a href="services.html" style="color: #79533E; text-decoration: none;">Dessert Culture</a> |
+<a href="blog.html" style="color: #79533E; text-decoration: none;">Sweet Recipes</a> |
+<a href="contact.html" style="color: #79533E; text-decoration: none;">Contact</a>
+
+    </nav>
+
+    <p style="margin: 0; color: #5E4636; font-size: 14px;">
+        Copyright &copy; Sweet Enjoyer. All rights reserved.
+    </p>
+
+</footer>
+
+<div class="student-footer" style="width: 100%; max-width: none; box-sizing: border-box; background: transparent; margin: 0 auto; padding: 15px; text-align: center; clear: both; display: block;">        <p>Student ID: 26224550 | Name: Nway Nway Win</p>
+    </div>
+
+</body>
+</html>
